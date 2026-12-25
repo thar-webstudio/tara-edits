@@ -318,6 +318,51 @@
       font-weight: 600;
     }
 
+
+    /* Reels Grid */
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .reel-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: 0.25s;
+    }
+
+    .reel-card:hover {
+      border-color: var(--emerald);
+      transform: translateY(-4px);
+    }
+
+    .reel-card video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      display: block;
+      background: #0a0f0d;
+    }
+
+    .reel-info {
+      padding: 14px 16px;
+    }
+
+    .reel-info h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .reel-info span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    
     /* Mobile Responsive */
     @media (max-width: 820px) {
       .hero {
@@ -419,6 +464,45 @@
     </div>
   </section>
 
+  <!-- Portfolio / Reels Section -->
+  <section id="work">
+    <div class="section-title">
+      <h2>Featured <span>Reels & Edits</span></h2>
+      <p>Tap play on any video to preview my work.</p>
+    </div>
+
+    <div class="reels-grid">
+      <!-- Video 1 -->
+      <div class="reel-card">
+        <video src="reel1.mp4" controls preload="none" poster="thumb1.jpg"></video>
+        <div class="reel-info">
+          <h3>Wedding Highlight</h3>
+          <span>Wedding • Color Grading</span>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="reel-card">
+        <video src="reel2.mp4" controls preload="none" poster="thumb2.jpg"></video>
+        <div class="reel-info">
+          <h3>Smooth Slow-Mo Edit</h3>
+          <span>Speed Ramp • Reels</span>
+        </div>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="reel-card">
+        <video src="reel3.mp4" controls preload="none" poster="thumb3.jpg"></video>
+        <div class="reel-info">
+          <h3>YouTube Short Edit</h3>
+          <span>Shorts • Sound Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  
   <!-- Tools Section -->
   <section>
     <div class="tools-box">
